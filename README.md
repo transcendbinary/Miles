@@ -6,6 +6,4 @@ Miles can answer questions about our legal pages, shipping/refund policies, Any 
 
 Miles will ALWAYS remain a seperate window and you will never see a Pop-Up chat window on our website. 
 
-In the Interest of transparency, Our System prompt and knowledge base[^1] is publicly available here.
-
-[^1]: Note: Knowledge is temporarily disabled
+In the Interest of transparency, Our System prompt and knowledge base is publicly available here.
